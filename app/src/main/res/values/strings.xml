@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">CashNest</string>
+    <string name="notification_channel_name">ঋণ / ধার রিমাইন্ডার</string>
+    <string name="notification_channel_desc">ধার দেওয়া টাকা ফেরত নেওয়ার সময়ের অ্যালার্ট</string>
+</resources>
